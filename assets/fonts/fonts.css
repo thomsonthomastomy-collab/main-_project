@@ -1,0 +1,34 @@
+/* ==========================================================
+   Anti Bakery — local fonts (Latin subset, WOFF2)
+   Usage: <link rel="stylesheet" href="assets/fonts/fonts.css">
+   Lora and DM Sans are VARIABLE fonts: one file covers
+   every weight from 400 to 700.
+   All three fonts: SIL Open Font License (see OFL.txt).
+   ========================================================== */
+
+/* Headings — serif */
+@font-face {
+  font-family: "Lora";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("lora/Lora-Variable.woff2") format("woff2");
+}
+
+/* Body & UI — sans-serif */
+@font-face {
+  font-family: "DM Sans";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("dm-sans/DMSans-Variable.woff2") format("woff2");
+}
+
+/* Logo "Anti" — script */
+@font-face {
+  font-family: "Allura";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("allura/Allura-Regular.woff2") format("woff2");
+}

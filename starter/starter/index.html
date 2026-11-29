@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Anti Bakery — Baked with Love, Made for You!</title>
+  <meta name="description" content="Every bite is a perfect blend of fresh ingredients and pure happiness.">
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ================= 1. NAVBAR ================= -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="#" class="logo">Anti</a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#" class="active">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About Us</a>
+        <a href="#about">Our Story</a>
+        <a href="#">Blog</a>
+        <a href="#contact">Contact</a>
+        <a href="#menu" class="btn btn-primary btn-small nav-mobile-btn">Order Now</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#" class="icon-btn user-link" aria-label="My account">
+          <img src="assets/icons/user.svg" alt="">
+        </a>
+        <a href="#" class="icon-btn cart-link" aria-label="Cart">
+          <img src="assets/icons/shopping-bag.svg" alt="">
+          <span class="cart-badge" id="cartCount">2</span>
+        </a>
+        <a href="#menu" class="btn btn-primary btn-small nav-order-btn">Order Now</a>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">
+          <img src="assets/icons/menu.svg" alt="" id="menuIcon">
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= 2. HERO ================= -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <h1>
+            <span class="hero-small">Baked with</span>
+            <span class="hero-big">Love,</span>
+            <span class="hero-small">Made for</span>
+            <span class="hero-big">You!</span>
+          </h1>
+          <img src="assets/icons/heart-doodle.svg" alt="" class="heart-doodle">
+          <p>Every bite is a perfect blend of fresh ingredients and pure happiness.</p>
+          <div class="hero-buttons">
+            <a href="#menu" class="btn btn-primary btn-large">Order Now</a>
+            <a href="#menu" class="btn btn-outline btn-large">
+              <img src="assets/icons/play.svg" alt=""> Our Menu
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <img src="assets/images/hero-cake.jpg" alt="Chocolate drip cake topped with fresh strawberries, blueberries and blackberries">
+          <div class="customers">
+            <div class="avatars">
+              <img src="assets/images/customer-1.jpg" alt="">
+              <img src="assets/images/customer-2.jpg" alt="">
+              <img src="assets/images/customer-3.jpg" alt="">
+              <img src="assets/images/customer-4.jpg" alt="">
+            </div>
+            <div>
+              <strong>200+</strong>
+              <span>Happy Customers</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. FEATURES ================= -->
+    <section class="container">
+      <div class="features">
+        <div class="feature">
+          <img src="assets/icons/feature-cake.png" alt="">
+          <h3>Freshly Baked</h3>
+          <p>Everyday fresh from our oven to you.</p>
+        </div>
+        <div class="feature">
+          <img src="assets/icons/feature-bowl.png" alt="">
+          <h3>Premium Ingredients</h3>
+          <p>We use the finest quality ingredients.</p>
+        </div>
+        <div class="feature">
+          <img src="assets/icons/feature-whisk.png" alt="">
+          <h3>100% Handmade</h3>
+          <p>Made with care by our bakers.</p>
+        </div>
+        <div class="feature">
+          <img src="assets/icons/feature-scooter.png" alt="">
+          <h3>Fast Delivery</h3>
+          <p>Quick &amp; safe delivery at your doorstep.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. PROMO CARDS ================= -->
+    <section class="container promos">
+      <article class="promo promo-purple">
+        <div class="promo-text">
+          <h2>Sweet Delights</h2>
+          <p class="promo-label">For every moment</p>
+          <p>From classic cookies to decadent cakes, we have treats for every craving.</p>
+          <a href="#menu" class="btn btn-white">Explore Menu</a>
+        </div>
+        <img src="assets/images/cookies.jpg" alt="Chocolate chip cookies" class="promo-img">
+      </article>
+
+      <article class="promo promo-pink">
+        <div class="promo-text">
+          <h2 class="deal-title">Deal <span class="of">of</span> the Day</h2>
+          <p class="discount">20%OFF</p>
+          <p class="deal-sub">On All Pastries</p>
+          <button class="btn btn-pink" id="dealBtn">Grab the Deal</button>
+        </div>
+        <img src="assets/images/pastry.jpg" alt="Chocolate pastry slice with a strawberry" class="promo-img">
+      </article>
+    </section>
+
+    <!-- ================= 5. BESTSELLERS ================= -->
+    <section class="container section" id="menu">
+      <div class="section-head">
+        <h2 class="section-title">Our Bestsellers</h2>
+        <a href="#" class="btn btn-primary btn-small">View All</a>
+      </div>
+
+      <div class="products">
+        <article class="product-card">
+          <img src="assets/images/cupcake.jpg" alt="Chocolate cupcake">
+          <div class="product-info">
+            <div>
+              <h3>Chocolate Cupcake</h3>
+              <p class="price">$2.50</p>
+            </div>
+            <button class="cart-btn" data-name="Chocolate Cupcake" aria-label="Add Chocolate Cupcake to cart">
+              <img src="assets/icons/shopping-cart-white.svg" alt="">
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="assets/images/cheesecake.jpg" alt="Berry cheesecake">
+          <div class="product-info">
+            <div>
+              <h3>Berry Cheesecake</h3>
+              <p class="price">$3.75</p>
+            </div>
+            <button class="cart-btn" data-name="Berry Cheesecake" aria-label="Add Berry Cheesecake to cart">
+              <img src="assets/icons/shopping-cart-white.svg" alt="">
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="assets/images/brownie.jpg" alt="Chocolate brownie">
+          <div class="product-info">
+            <div>
+              <h3>Chocolate Brownie</h3>
+              <p class="price">$2.99</p>
+            </div>
+            <button class="cart-btn" data-name="Chocolate Brownie" aria-label="Add Chocolate Brownie to cart">
+              <img src="assets/icons/shopping-cart-white.svg" alt="">
+            </button>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <img src="assets/images/doughnut.jpg" alt="Classic doughnut">
+          <div class="product-info">
+            <div>
+              <h3>Classic Doughnut</h3>
+              <p class="price">$1.99</p>
+            </div>
+            <button class="cart-btn" data-name="Classic Doughnut" aria-label="Add Classic Doughnut to cart">
+              <img src="assets/icons/shopping-cart-white.svg" alt="">
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= 6. ABOUT ================= -->
+    <section class="container" id="about">
+      <div class="about">
+        <div class="about-text">
+          <p class="label">About Us</p>
+          <h2>The Heart Behind Every Bake</h2>
+          <p>At Anti, we believe that the best moments in life are sweet.<br>
+            Our mission is to create baked goodies that bring people together and make every moment special.</p>
+          <a href="#" class="btn btn-primary btn-medium">Learn More About Us</a>
+        </div>
+
+        <img src="assets/images/about-cake.jpg" alt="Baker piping cream on a red velvet cake" class="about-img">
+
+        <div class="values">
+          <div class="value">
+            <div class="value-icon"><img src="assets/icons/award-purple.svg" alt=""></div>
+            <div>
+              <h3>Quality</h3>
+              <p>We never compromise on quality.</p>
+            </div>
+          </div>
+          <div class="value">
+            <div class="value-icon"><img src="assets/icons/heart-purple.svg" alt=""></div>
+            <div>
+              <h3>Passion</h3>
+              <p>Baking is not just our business, it's our passion.</p>
+            </div>
+          </div>
+          <div class="value">
+            <div class="value-icon"><img src="assets/icons/handshake-purple.svg" alt=""></div>
+            <div>
+              <h3>Trust</h3>
+              <p>Thousands trust us for their sweet celebrations.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 7. TRUST BAR ================= -->
+    <section class="trust-bar">
+      <div class="container trust-inner">
+        <div class="trust-item">
+          <img src="assets/icons/credit-card-white.svg" alt="">
+          <div>
+            <h3>Secure Payment</h3>
+            <p>100% secure &amp; trusted</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <img src="assets/icons/package-check-white.svg" alt="">
+          <div>
+            <h3>Hygienic Packaging</h3>
+            <p>Packed with care</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <img src="assets/icons/headset-white.svg" alt="">
+          <div>
+            <h3>Customer Support</h3>
+            <p>We're here to help</p>
+          </div>
+        </div>
+        <div class="trust-item">
+          <img src="assets/icons/refresh-cw-white.svg" alt="">
+          <div>
+            <h3>Easy Returns</h3>
+            <p>Hassle-free returns</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 8. CRAFTED FOR EVERY CRAVING ================= -->
+    <section class="container section crafted">
+      <div class="crafted-text">
+        <h2 class="section-title">Crafted for Every Craving</h2>
+        <p>Explore our wide range of baked goodies made just for you.</p>
+
+        <div class="categories" id="categories">
+          <button class="category"><img src="assets/icons/category-cakes.svg" alt=""> Cakes</button>
+          <button class="category"><img src="assets/icons/category-pastries.svg" alt=""> Pastries</button>
+          <button class="category"><img src="assets/icons/category-cupcakes.svg" alt=""> Cupcakes</button>
+          <button class="category"><img src="assets/icons/category-cookies.svg" alt=""> Cookies</button>
+          <button class="category"><img src="assets/icons/category-brownies.svg" alt=""> Brownies</button>
+          <button class="category"><img src="assets/icons/category-doughnuts.svg" alt=""> Doughnuts</button>
+        </div>
+        <p class="category-message" id="categoryMessage"></p>
+
+        <a href="#menu" class="btn btn-primary btn-medium">View Full Menu</a>
+      </div>
+
+      <img src="assets/images/crafted.jpg" alt="Baker decorating cakes in the bakery" class="crafted-img">
+    </section>
+
+    <!-- ================= 9. TESTIMONIALS ================= -->
+    <section class="testimonials">
+      <div class="container">
+        <h2 class="section-title center">What Our Customers Say</h2>
+
+        <div class="reviews">
+          <article class="review">
+            <img src="assets/images/avatar-1.jpg" alt="Sarah J." class="review-avatar">
+            <div>
+              <p class="quote quote-primary">Anti never disappoints! The cakes are fresh, delicious &amp; beautiful.</p>
+              <p class="name">— Sarah J.</p>
+              <div class="stars">
+                <img src="assets/icons/star-pink.svg" alt="">
+                <img src="assets/icons/star-pink.svg" alt="">
+                <img src="assets/icons/star-pink.svg" alt="">
+                <img src="assets/icons/star-pink.svg" alt="">
+                <img src="assets/icons/star-pink.svg" alt="">
+              </div>
+            </div>
+          </article>
+
+          <article class="review">
+            <img src="assets/images/avatar-2.jpg" alt="Michael T." class="review-avatar">
+            <div>
+              <p class="quote">The best bakery in town! Always my go-to for every celebration.</p>
+              <p class="name">— Michael T.</p>
+              <div class="stars">
+                <img src="assets/icons/star-pink.svg" alt="">
+                <img src="assets/icons/star-pink.svg" alt="">
+                <img src="assets/icons/star-pink.svg" alt="">
+                <img src="assets/icons/star-pink.svg" alt="">
+                <img src="assets/icons/star-pink.svg" alt="">
+              </div>
+            </div>
+          </article>
+
+          <article class="review">
+            <img src="assets/images/avatar-3.jpg" alt="Priya S." class="review-avatar">
+            <div>
+              <p class="quote">Amazing taste and fantastic service! Highly recommended.</p>
+              <p class="name">— Priya S.</p>
+              <div class="stars">
+                <img src="assets/icons/star-pink.svg" alt="">
+                <img src="assets/icons/star-pink.svg" alt="">
+                <img src="assets/icons/star-pink.svg" alt="">
+                <img src="assets/icons/star-pink.svg" alt="">
+                <img src="assets/icons/star-pink.svg" alt="">
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 10. CTA BANNER ================= -->
+    <section class="container section">
+      <div class="cta">
+        <div class="cta-text">
+          <h2>Life is Better with Cake!</h2>
+          <p>Order now and make every moment sweeter.</p>
+          <a href="#menu" class="btn btn-white">Order Now</a>
+        </div>
+        <img src="assets/images/cta-cake.jpg" alt="Slice of layered chocolate cake" class="cta-img">
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= 11. FOOTER ================= -->
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo logo-footer">Anti</a>
+        <p>Baking happiness into every bite. Fresh ingredients, handmade with love.</p>
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><img src="assets/icons/social-facebook-white.svg" alt=""></a>
+          <a href="#" aria-label="Instagram"><img src="assets/icons/social-instagram-white.svg" alt=""></a>
+          <a href="#" aria-label="YouTube"><img src="assets/icons/social-youtube-white.svg" alt=""></a>
+          <a href="#" aria-label="Pinterest"><img src="assets/icons/social-pinterest-white.svg" alt=""></a>
+        </div>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Customer Service</h3>
+        <ul>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Shipping Policy</a></li>
+          <li><a href="#">Return Policy</a></li>
+          <li><a href="#">Terms &amp; Conditions</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Contact Us</h3>
+        <ul class="contact-list">
+          <li><img src="assets/icons/map-pin.svg" alt=""> 123 Sweet Avenue,<br>Bakery Town, USA</li>
+          <li><img src="assets/icons/phone.svg" alt=""> +1 234 567 890</li>
+          <li><img src="assets/icons/mail.svg" alt=""> hello@anti.com</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="copyright">© 2025 Anti Bakery. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
