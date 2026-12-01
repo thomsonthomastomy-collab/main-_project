@@ -40,6 +40,54 @@
       </div>
     </div>
   </header>
+ <section class="container section" id="order">
+      <h2 class="section-title center">Order Your Cake</h2>
+ 
+      <form id="orderForm" class="order-form" novalidate>
+        <div class="field">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" required minlength="3">
+          <p class="error" id="name-error" aria-live="polite"></p>
+        </div>
+ 
+        <div class="field">
+          <label for="phone">WhatsApp number</label>
+          <input id="phone" name="phone" type="tel" required pattern="[6-9][0-9]{9}" inputmode="numeric">
+          <p class="error" id="phone-error" aria-live="polite"></p>
+        </div>
+ 
+        <div class="field">
+          <label for="cake">Choose a cake</label>
+          <select id="cake" name="cake" required>
+            <option value="">-- Select --</option>
+          </select>
+          <p class="error" id="cake-error" aria-live="polite"></p>
+        </div>
+ 
+        <div class="field">
+          <label for="qty">Quantity</label>
+          <input id="qty" name="qty" type="number" required min="1" max="20" value="1">
+          <p class="error" id="qty-error" aria-live="polite"></p>
+        </div>
+ 
+        <div class="field">
+          <label for="pickup">Pickup date</label>
+          <input id="pickup" name="pickup" type="date" required>
+          <p class="error" id="pickup-error" aria-live="polite"></p>
+        </div>
+ 
+        <label class="check">
+          <input name="eggless" type="checkbox"> Eggless please
+        </label>
+ 
+        <p class="total">Total: <strong id="liveTotal">$0.00</strong></p>
+ 
+        <button type="submit" class="btn btn-primary btn-large">Order on WhatsApp</button>
+      </form>
+ 
+      <div class="success" id="successCard" hidden></div>
+    </section>
+
 
   <main>
 
