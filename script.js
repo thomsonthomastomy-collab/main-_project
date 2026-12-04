@@ -42,11 +42,11 @@ form.addEventListener("submit", function(event) {
     const pickupError = document.getElementById("pickup-error");
 
 
-        if (name.value.trim() === "") {
+        if (name.value === "") {
 
     nameError.textContent = "Please enter your name";
 
-} else if (name.value.trim().length < 3) {
+} else if (name.value.length < 3) {
 
     nameError.textContent = "Name must be at least 3 characters";
 
@@ -57,7 +57,7 @@ form.addEventListener("submit", function(event) {
 }
    
 
-if (phone.value.trim()===""){
+if (phone.value ===""){
     phoneError.textContent="please enter your phone number"
 }
 
@@ -80,7 +80,9 @@ if(qty.value.trim()===""){
 
 else if(qty.value >=1 ||qty.value <=20)
 
-    qtyError.textContent="must 1 or 20"
+   
     
 
 });
+
+
